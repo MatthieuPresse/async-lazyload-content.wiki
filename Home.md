@@ -117,6 +117,8 @@ La marge est aussi inférieure au cas ou on est chargé par le bas et qu'on scro
         </body>
     </html></script></div>
 
+Attention, le contenu s'il doit lui même contenir des balises script, il faut encoder la balise fermante, pour pas que le navigateur croit à la fermeture de notre balise type html.
+Donc `<script>` devient `&lt;script>` 
 
 ## Documentations
 
